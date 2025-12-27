@@ -1,0 +1,16 @@
+span{
+    color: rgb(181, 5, 193);
+    font-style: italic;
+}
+i{
+    font-weight: bold;
+
+}
+em{
+    font-weight: bold;
+}
+ 
+p{
+    line-height: 20px;
+    font-family: sans-serif;
+}
